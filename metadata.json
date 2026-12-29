@@ -1,0 +1,6 @@
+{
+  "name": "MT30 TRADING",
+  "description": "Mobile-first TradingView-inspired gold trading terminal for XAUUSD and XAUUSDm with interactive candlestick charts, RSI/MACD/EMA indicators, AI BUY/SELL/HOLD analysis, watchlist, price alerts, and paper trading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
